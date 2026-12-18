@@ -1,0 +1,35 @@
+         PERERA STORES
+    12 Temple Street, Kandy
+       Tel: 081 222 3344
+        shop@example.com
+       VAT TIN: 123456789
+--------------------------------
+Bill: B-000482
+Date: 16/12/2026 2:35 PM
+Cashier: Kamala
+--------------------------------
+  Samba rice 5 kg
+  1 x 1,250.00          1,250.00
+* Milk powder 400 g
+  2 x 1,130.00          2,260.00
+  Ceylon tea 200 g
+  1 x 540.00              540.00
+  Bath soap 100 g
+  3 x 150.00              450.00
+--------------------------------
+Subtotal                4,600.00
+Item discounts           -100.00
+TOTAL Rs.               4,500.00
+VAT 18% included          686.44
+Cash                    5,000.00
+Change                    500.00
+--------------------------------
+       * Discounted item
+      You saved Rs. 100.00
+           Thank you
+
+       [BARCODE CODE128]
+          000482-7Q4K
+
+   ** Free POS software by **
+   github.com/navindusankalpa

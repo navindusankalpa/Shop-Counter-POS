@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": [
+    "vite.config.mts",
+    "vitest.config.mts",
+    "playwright.config.ts",
+    "playwright.screenshots.config.ts",
+    "tests/**/*.ts"
+  ]
+}

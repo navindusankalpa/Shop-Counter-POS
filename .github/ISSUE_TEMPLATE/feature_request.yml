@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest something that would help your shop
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you need to do in your shop?
+      description: Describe the task or problem, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+    validations:
+      required: true
+  - type: input
+    id: shop
+    attributes:
+      label: Type of shop (optional)
+      placeholder: Grocery, pharmacy, hardware store, bookshop...

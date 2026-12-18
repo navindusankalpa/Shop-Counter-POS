@@ -1,0 +1,38 @@
+appId: lk.shopcounter.pos
+productName: Shop Counter POS
+copyright: Copyright (c) 2026 Shop Counter POS contributors
+npmRebuild: false
+directories:
+  output: release
+  buildResources: resources
+files:
+  - dist/**/*
+  - package.json
+extraResources:
+  - from: migrations
+    to: migrations
+asar: true
+asarUnpack:
+  - node_modules/better-sqlite3/prebuilds/**/*
+  - node_modules/@node-rs/argon2-win32-x64-msvc/**/*
+  - node_modules/@serialport/bindings-cpp/prebuilds/**/*
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Shop-Counter-POS-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+publish:
+  provider: github
+  owner: navindusankalpa
+  repo: Shop-Counter-POS
+  releaseType: draft

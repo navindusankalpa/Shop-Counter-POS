@@ -1,0 +1,76 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check the tag, package version and policy file
+        shell: pwsh
+        run: |
+          $tagVersion = $env:GITHUB_REF_NAME -replace '^v', ''
+          $package = Get-Content package.json -Raw | ConvertFrom-Json
+          if ($package.version -ne $tagVersion) {
+            throw "The tag $env:GITHUB_REF_NAME does not match package.json version $($package.version)."
+          }
+          $policy = Get-Content policy.json -Raw | ConvertFrom-Json
+          if ($policy.minimumSafeVersion -notmatch '^\d+\.\d+\.\d+$') {
+            throw 'policy.json minimumSafeVersion must look like 1.2.3.'
+          }
+          if ([version]$policy.minimumSafeVersion -gt [version]$tagVersion) {
+            throw 'policy.json minimumSafeVersion cannot be newer than this release.'
+          }
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit and migration tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Smoke test the Electron app
+        run: npx playwright test
+
+      - name: Build NSIS installer
+        run: npm run dist
+
+      # Code signing placeholder. Add the SignPath Foundation signing step here
+      # once it is set up. Never commit certificates or keys.
+      - name: Code signing
+        run: echo "Code signing is not configured yet. The installer is unsigned."
+
+      - name: Create draft release with installer files
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          $files = @()
+          $files += (Get-ChildItem release -Filter 'Shop-Counter-POS-Setup-*.exe').FullName
+          $files += (Get-ChildItem release -Filter '*.blockmap').FullName
+          $files += (Resolve-Path 'release/latest.yml').Path
+          $files += (Resolve-Path 'policy.json').Path
+          gh release create $tag --draft --verify-tag --title "Shop Counter POS $tag" --notes "Draft release. Test the installer before publishing by hand." $files

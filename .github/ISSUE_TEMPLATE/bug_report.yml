@@ -1,0 +1,77 @@
+name: Bug report
+description: Something in Shop Counter POS does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Please do not include real customer data, passwords or your recovery code.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown on the About page, for example 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Billing
+        - Receipts
+        - Returns
+        - Inventory
+        - Day open and close
+        - Printer or cash drawer
+        - Dashboard or reports
+        - Users and sign-in
+        - Backups, restore or updates
+        - Installation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The steps, one per line.
+      placeholder: |
+        1. Open Billing
+        2. Scan a product
+        3. Press F9
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact message on the screen, if any.
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Printer, cash drawer or scanner (if related)
+      description: Make, model and how it is connected (USB, network or COM port)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log extract (optional)
+      description: From %LOCALAPPDATA%\ShopCounterPOS\logs\main.log. Remove anything private first.
+      render: text
