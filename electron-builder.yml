@@ -1,6 +1,6 @@
 appId: lk.shopcounter.pos
 productName: Shop Counter POS
-copyright: Copyright (c) 2026 Shop Counter POS contributors
+copyright: Copyright (c) 2026 Navindu Karunarathne
 npmRebuild: false
 directories:
   output: release

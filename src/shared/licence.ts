@@ -1,11 +1,10 @@
 export const APP_NAME = 'Shop Counter POS';
-export const COPYRIGHT_HOLDER = 'Shop Counter POS contributors';
+export const COPYRIGHT_HOLDER = 'Navindu Karunarathne';
 export const COPYRIGHT_YEAR = 2026;
 export const REPOSITORY_URL = 'https://github.com/navindusankalpa/Shop-Counter-POS';
 
 export const COPYRIGHT_LINE = `© ${COPYRIGHT_YEAR} ${COPYRIGHT_HOLDER}`;
 
-/** The MIT licence text, as in the LICENSE file in the repository. */
 export const MIT_LICENCE_TEXT = `MIT License
 
 Copyright (c) ${COPYRIGHT_YEAR} ${COPYRIGHT_HOLDER}
@@ -26,4 +25,5 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.`;
+SOFTWARE.
+`;

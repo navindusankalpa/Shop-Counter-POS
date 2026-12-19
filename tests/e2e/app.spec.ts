@@ -407,7 +407,7 @@ test('sets up the shop, signs in, manages users and settings, locks and signs ou
     await window.getByRole('button', { name: 'About', exact: true }).click();
     await expect(window.getByRole('heading', { name: 'About Shop Counter POS' })).toBeVisible();
     await expect(window.getByRole('heading', { name: 'Free to use' })).toBeVisible();
-    await expect(window.getByText('© 2026 Shop Counter POS contributors').first()).toBeVisible();
+    await expect(window.getByText('© 2026 Navindu Karunarathne').first()).toBeVisible();
 
     // Lock with the topbar button, refuse a wrong PIN, unlock with the right one.
     await window.getByRole('button', { name: 'Lock' }).click();

@@ -1,6 +1,6 @@
 {
   "name": "shop-counter-pos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Free, offline point of sale (POS) and inventory software for Windows, made for retail shops in Sri Lanka",
   "keywords": [
@@ -29,7 +29,7 @@
   "bugs": {
     "url": "https://github.com/navindusankalpa/Shop-Counter-POS/issues"
   },
-  "author": "Shop Counter POS contributors",
+  "author": "Navindu Karunarathne",
   "license": "MIT",
   "main": "dist/electron/main/index.js",
   "scripts": {

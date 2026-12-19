@@ -5,6 +5,7 @@ import {
   COPYRIGHT_LINE,
   MIT_LICENCE_TEXT,
   REPOSITORY_URL,
+  COPYRIGHT_HOLDER,
 } from '../shared/licence';
 
 export function AboutPage(): React.JSX.Element {
@@ -30,15 +31,16 @@ export function AboutPage(): React.JSX.Element {
       <div className="page-header">
         <div>
           <h1>About {APP_NAME}</h1>
-          <p>Free point of sale software for shops, released under the MIT licence. Developed by Navindu Karunarathne</p>
+          <p>Free point of sale software for shops, released under the MIT licence.</p>
+          <p>Developed by {COPYRIGHT_HOLDER}</p>
         </div>
       </div>
 
       <section className="card" aria-labelledby="about-free">
         <h2 className="section-title" id="about-free">Free to use</h2>
         <p className="card-lead">
-          {APP_NAME} is free of charge. You may use it in your shop, copy it, change it and share it, including in a
-          business, as long as the copyright notice and the licence text are kept with it.
+          {APP_NAME} is free of charge. Use it in your shop, copy it, change it, and share it,
+          including in a business, provided the copyright notice and licence text remain with it.
         </p>
         <p className="card-lead">
           The software is provided as it is, without warranty of any kind. Check the results it gives, and keep your
@@ -63,7 +65,7 @@ export function AboutPage(): React.JSX.Element {
       <section className="card" aria-labelledby="about-licence">
         <h2 className="section-title" id="about-licence">Licence</h2>
         <details>
-          <summary>Show the full MIT licence text</summary>
+          <summary>Show the full licence text</summary>
           <pre className="licence-text">{MIT_LICENCE_TEXT}</pre>
         </details>
       </section>

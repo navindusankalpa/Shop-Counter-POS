@@ -29,7 +29,7 @@ Shop Counter POS is a free, open-source billing and inventory system for grocery
 
 ## Project status
 
-Version **0.1.0**. All features below are built and covered by automated tests. The app has **not yet been used in a real shop**, and the receipt printer and cash drawer have not yet been tried on real devices (see [Receipt printer and cash drawer](#receipt-printer-and-cash-drawer)). Try it alongside your current system before you rely on it.
+Version **0.1.1**. All features below are built and covered by automated tests. The app has **not yet been used in a real shop**, and the receipt printer and cash drawer have not yet been tried on real devices (see [Receipt printer and cash drawer](#receipt-printer-and-cash-drawer)). Try it alongside your current system before you rely on it.
 
 ---
 
@@ -421,6 +421,12 @@ If Shop Counter POS is useful to you, give the repository a star so other shop o
 ## Licence
 
 Shop Counter POS is free software released under the [MIT licence](LICENSE).
-Copyright (c) 2026 Shop Counter POS contributors.
+Copyright (c) 2026 Navindu Karunarathne.
 
 The software is provided as it is, without warranty. Check its results against your own records until you are confident it suits your shop.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F-ff69b4?style=for-the-badge" alt="Made with love">
+  <a href="https://github.com/navindusankalpa"><img src="https://img.shields.io/badge/by-Navindu%20Karunarathne-blueviolet?style=for-the-badge" alt="by Navindu"></a>
+  <img src="https://img.shields.io/badge/IN-Sri%20Lanka-8D153A?style=for-the-badge" alt="Sri Lankan flag — Sri Lanka">
+</p>
